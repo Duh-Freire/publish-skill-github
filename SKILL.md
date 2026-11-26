@@ -13,8 +13,8 @@ description: >-
   no skills.sh or nova versão da skill.
 license: MIT
 metadata:
-  author: duphl-wq
-  version: "1.1.0"
+  author: Duh-Freire
+  version: "1.1.1"
 ---
 
 # Publish a skill on GitHub

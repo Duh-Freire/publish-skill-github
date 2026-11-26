@@ -6,7 +6,7 @@ It is like moving house with a crew that also checks every box for personal docu
 
 Under the hood, `publish-skill-github` is an [Agent Skill](https://code.claude.com/docs/en/skills) for Claude Code that runs the whole open-source release of a skill. It scrubs private data, creates the repository with `gh`, writes the README and license, picks the topics, attaches a `.skill` package to a release and gets the skill listed on [skills.sh](https://skills.sh). You get a preview and give the final yes before anything goes public.
 
-[![skills.sh](https://skills.sh/b/duphl-wq/publish-skill-github)](https://skills.sh/duphl-wq/publish-skill-github)
+[![skills.sh](https://skills.sh/b/Duh-Freire/publish-skill-github)](https://skills.sh/Duh-Freire/publish-skill-github)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-skill-D97757)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
@@ -33,7 +33,7 @@ Publishing a skill by hand means a dozen small steps, and it is easy to forget t
 ### Quick install (via [skills.sh](https://skills.sh))
 
 ```bash
-npx skills add duphl-wq/publish-skill-github
+npx skills add Duh-Freire/publish-skill-github
 ```
 
 ### Claude Code (manual)
@@ -41,20 +41,20 @@ npx skills add duphl-wq/publish-skill-github
 Personal (available in every project):
 
 ```bash
-git clone https://github.com/duphl-wq/publish-skill-github.git ~/.claude/skills/publish-skill-github
+git clone https://github.com/Duh-Freire/publish-skill-github.git ~/.claude/skills/publish-skill-github
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/duphl-wq/publish-skill-github.git "$env:USERPROFILE\.claude\skills\publish-skill-github"
+git clone https://github.com/Duh-Freire/publish-skill-github.git "$env:USERPROFILE\.claude\skills\publish-skill-github"
 ```
 
 Restart Claude Code; the skill shows up as `/publish-skill-github`.
 
 ### Claude.ai / Claude desktop
 
-Download `publish-skill-github.skill` from the [latest release](https://github.com/duphl-wq/publish-skill-github/releases/latest) and upload it under **Settings → Capabilities → Skills**.
+Download `publish-skill-github.skill` from the [latest release](https://github.com/Duh-Freire/publish-skill-github/releases/latest) and upload it under **Settings → Capabilities → Skills**.
 
 **Requirements:** [GitHub CLI](https://cli.github.com) (`gh`), Git, Python 3.8+ (standard library only) and Node.js for the `npx skills` step. The skill walks you through `gh auth login --web` if you are not logged in.
 
